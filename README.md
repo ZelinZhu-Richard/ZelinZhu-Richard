@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Richard (Zelin Zhu) 👋</h1>
 
 <p align="center">
-  CS + Economics at UNC Chapel Hill · ML research · AI-native quant · building in public
+  High School Senior interested in ML + Quant · ML research · AI-native quant · building in public
 </p>
 
 <p align="center">
