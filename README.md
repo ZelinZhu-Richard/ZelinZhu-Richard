@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zelinzhu-richard.github.io/">
-    <img src="./assets/quant-desk.svg" width="100%" alt="Richard (Zelin) Zhu: high school senior into ML and quant, shown as a market terminal. Building ZeroMind; ML research at UNC PRIMES; quant dev at MeridianAlgo. Shipped Nexus Tensor Alpha and EqualVoice.">
+    <img src="./assets/rotation.svg" width="100%" alt="Rotating header for Richard (Zelin) Zhu, four designs in turn: a market terminal (building ZeroMind; ML research at UNC PRIMES; quant dev at MeridianAlgo; shipped Nexus Tensor Alpha and EqualVoice), a 1930s night-train travel poster, a star chart of things shipped, and a ski trail map with runs named after his work.">
   </a>
 </p>
 
@@ -38,10 +38,6 @@ High school senior interested in ML + quant. I'm not just enthusiastic about AI,
 - [POV Films](https://github.com/ZelinZhu-Richard/ZelinZhu-Richard.github.io/tree/main/workspace/pov-films): five first-person night films built in Blender, plus a real-time three.js viewer.
 - [Neon Rain](https://zelinzhu-richard.github.io/video/): agentic AI filmmaking with image models, computer graphics and temporal checks.
 
-<p align="center">
-  <img src="./assets/travel-poster.svg" width="100%" alt="A 1930s Art Deco travel poster: By night train to Richard Zhu. A steam train crosses a viaduct under aurora rays and snowy peaks while a lone skier watches. ML + quant, one shipped thing at a time. Now building ZeroMind.">
-</p>
-
 ### `~/stack`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -70,12 +66,4 @@ High school senior interested in ML + quant. I'm not just enthusiastic about AI,
   <img height="195" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ZelinZhu-Richard&theme=shadow_blue&layout=compact" alt="Top languages">
 </p>
 
-### `~/sky`
-
-<p align="center">
-  <a href="https://zelinzhu-richard.github.io/">
-    <img src="./assets/constellation.svg" width="100%" alt="A star chart titled Richard Zhu, the constellation of things shipped: ZeroMind is the brightest star, joined to Nexus Tensor Alpha, EqualVoice, Apex Analysis, Paper Piano, Domain Expansion, Gym, Daily, The Starsea Line, POV Films and Neon Rain.">
-  </a>
-</p>
-
-<sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. All three images are drawn by code in [`tools/`](tools/): run `node build.mjs` in `tools/quant-desk`, `tools/travel-poster` or `tools/constellation`.</sub>
+<sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. The rotating header is drawn by code in [`tools/`](tools/): each design has its own `build.mjs`, and `tools/rotation/build.mjs` combines them.</sub>
