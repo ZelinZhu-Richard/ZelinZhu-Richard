@@ -99,18 +99,22 @@ const ntaX = Math.round(mX(17.5)) + 0.5;
 out.push(`<line x1="${ntaX}" y1="${pl.y0 - 2}" x2="${ntaX}" y2="${pl.y1 + 4}" stroke="${C.grey}" stroke-dasharray="2 3"/>`);
 out.push(t(ntaX - 5, pl.y0 + 8, 'NTA closed 06/26', { fill: C.grey, size: 12, anchor: 'end' }));
 
-// candles: a playful random walk with an upward drift (no real numbers)
+// candles: a playful exponential run (no real numbers): flat near IDEA, a small pullback
+// at the NTA close (q ~ 0.76), then a steep climb to SHIP. Noise scales with the level.
 const N = 46;
-const trend = q => 0.1 + 0.78 * q + 0.07 * Math.sin(q * Math.PI * 2.2) - 0.05 * Math.exp(-((q - 0.5) ** 2) / 0.006);
+const K = 4.4;
+const expo = q => (Math.exp(K * q) - 1) / (Math.exp(K) - 1);
+const trend = q => 0.07 + 0.86 * expo(q) - 0.045 * Math.exp(-((q - 0.77) ** 2) / 0.0012);
 const series = [];
 let prev = trend(0);
 for (let i = 0; i < N; i++) {
   const q = i / (N - 1);
-  const o = prev + gauss() * 0.012;
-  let c = trend(q) + gauss() * 0.04;
+  const vol = 0.006 + 0.05 * trend(q);
+  const o = prev + gauss() * vol * 0.3;
+  let c = trend(q) + gauss() * vol;
   if (i === N - 1) c = Math.max(c, o + 0.035);
-  const hi = Math.max(o, c) + Math.abs(gauss()) * 0.018 + 0.004;
-  const lo = Math.min(o, c) - Math.abs(gauss()) * 0.018 - 0.004;
+  const hi = Math.max(o, c) + Math.abs(gauss()) * vol * 0.5 + 0.003;
+  const lo = Math.min(o, c) - Math.abs(gauss()) * vol * 0.5 - 0.003;
   series.push({ o, c, hi, lo });
   prev = c;
 }
