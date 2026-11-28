@@ -9,9 +9,11 @@ import { dirname, join } from 'node:path';
 const W = 880, H = 412;
 const MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace";
 
-// palette: black, cyan (labels, up, active), red (down, closed), off-white, grey
+// palette: black; slate violet for labels and headings (LABEL env to try others);
+// Bloomberg orange only for the command layer (ZHU <GO>, function codes, tape tickers);
+// cyan for up/active, red for down/closed; off-white values; grey dims
 const C = {
-  bg: '#000', bar: '#1a1a1a', cyan: '#3dd6dc', red: '#ef4f4f', white: '#d8d8d8', grey: '#6a6a6a',
+  bg: '#000', bar: '#1a1a1a', label: process.env.LABEL || '#a49ccc', orange: '#ee8a2a', cyan: '#3dd6dc', red: '#ef4f4f', white: '#d8d8d8', grey: '#6a6a6a',
   rule: '#2e2e2e', grid: '#1c1c1c',
 };
 
@@ -39,8 +41,8 @@ out.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="5.5" fill
 
 // ---------- command bar ----------
 out.push(`<rect x="12" y="10" width="${W - 24}" height="20" fill="${C.bar}"/>`);
-out.push(t(20, 24.5, 'ZHU <GO>', { fill: C.cyan, size: 13, weight: 700 }));
-out.push(`<rect class="cursor" x="${20 + 8 * 8.2 + 4}" y="14" width="7.5" height="13" fill="${C.cyan}"/>`);
+out.push(t(20, 24.5, 'ZHU <GO>', { fill: C.orange, size: 13, weight: 700 }));
+out.push(`<rect class="cursor" x="${20 + 8 * 8.2 + 4}" y="14" width="7.5" height="13" fill="${C.orange}"/>`);
 let mx = 150;
 for (const w of ['ML', 'QUANT', 'BUILD', 'SHIP', 'FILMS', 'LABS']) {
   out.push(t(mx, 24.5, w, { fill: C.grey, size: 12.5 }));
@@ -50,9 +52,9 @@ out.push(t(W - 20, 24.5, 'ZelinZhu-Richard', { fill: C.grey, size: 12.5, anchor:
 
 // ---------- security header ----------
 out.push(t(12, 56, 'ZHU Richard (Zelin)', { fill: C.white, size: 20, weight: 700 }));
-out.push(t(12 + 19 * 12.4 + 16, 56, 'ML + QUANT', { fill: C.cyan, size: 20, weight: 700 }));
+out.push(t(12 + 19 * 12.4 + 16, 56, 'ML + QUANT', { fill: C.label, size: 20, weight: 700 }));
 const field = (x, y, k, v) => {
-  out.push(t(x, y, k, { fill: C.cyan, size: 12 }));
+  out.push(t(x, y, k, { fill: C.label, size: 12 }));
   out.push(t(x + k.length * 7.4 + 8, y, v, { fill: C.white, size: 12.5 }));
 };
 field(12, 77, 'STAGE', 'high school senior');
@@ -62,11 +64,12 @@ field(286, 94, 'X', '@zzl_richard');
 field(426, 94, 'LANG', 'EN · MANDARIN · SHANGHAINESE');
 out.push(hline(12, W - 12, 103));
 
-// ---------- panel helper: square, 1px rules, amber heading ----------
+// ---------- panel helper: square, 1px rules; function code in orange, title in slate violet ----------
 const panel = (x, y, w, h, num, title, right) => {
   out.push(`<rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" fill="none" stroke="${C.rule}"/>`);
   out.push(t(x + 8, y + 15, `${num})`, { fill: C.white, size: 12.5 }));
-  out.push(t(x + 32, y + 15, title, { fill: C.cyan, size: 12.5, weight: 700 }));
+  const [code, ...rest] = title.split('  ');
+  out.push(`<text x="${x + 32}" y="${y + 15}" font-size="12.5" font-weight="700" xml:space="preserve"><tspan fill="${C.orange}">${esc(code)}</tspan><tspan fill="${C.label}">  ${esc(rest.join('  '))}</tspan></text>`);
   if (right) out.push(t(x + w - 8, y + 15, right, { fill: C.grey, size: 12, anchor: 'end' }));
   out.push(hline(x + 1, x + w - 1, y + 21));
 };
@@ -134,9 +137,9 @@ out.push(`<g clip-path="url(#reveal)">${cdl.join('')}</g>`);
 // ---------- 2) positions ----------
 const Q = { x: 452, y: 110, w: 416, h: 198 };
 panel(Q.x, Q.y, Q.w, Q.h, '2', 'PORT  POSITIONS', '5 holdings');
-out.push(t(Q.x + 8, Q.y + 37, 'TKR', { fill: C.cyan, size: 12 }));
-out.push(t(Q.x + 56, Q.y + 37, 'NAME', { fill: C.cyan, size: 12 }));
-out.push(t(Q.x + Q.w - 8, Q.y + 37, 'STATUS', { fill: C.cyan, size: 12, anchor: 'end' }));
+out.push(t(Q.x + 8, Q.y + 37, 'TKR', { fill: C.label, size: 12 }));
+out.push(t(Q.x + 56, Q.y + 37, 'NAME', { fill: C.label, size: 12 }));
+out.push(t(Q.x + Q.w - 8, Q.y + 37, 'STATUS', { fill: C.label, size: 12, anchor: 'end' }));
 out.push(hline(Q.x + 8, Q.x + Q.w - 8, Q.y + 43));
 const rows = [
   ['ZMND', 'ZeroMind', 'one agent, every frontier model', 'BUILDING', C.cyan],
@@ -147,7 +150,7 @@ const rows = [
 ];
 rows.forEach(([tk, name, sub, st, sc], i) => {
   const y = Q.y + 60 + i * 29;
-  out.push(t(Q.x + 8, y, tk, { fill: C.cyan, size: 12.5 }));
+  out.push(t(Q.x + 8, y, tk, { fill: C.label, size: 12.5 }));
   out.push(t(Q.x + 56, y, name, { fill: C.white, size: 12.5 }));
   out.push(t(Q.x + 56, y + 14, sub, { fill: C.grey, size: 12 }));
   out.push(t(Q.x + Q.w - 8, y, st, { fill: sc, size: 12, anchor: 'end' }));
@@ -155,13 +158,13 @@ rows.forEach(([tk, name, sub, st, sc], i) => {
 
 // ---------- 3) news ----------
 const Nn = { x: 12, y: 316, w: W - 24, h: 58 };
-panel(Nn.x, Nn.y, Nn.w, Nn.h, '3', 'NEWS');
+panel(Nn.x, Nn.y, Nn.w, Nn.h, '3', 'TOP  NEWS');
 [
   ['ZeroMind in build: one agent on every frontier model, one memory of your whole life', 'NOW'],
   ['Nexus Tensor Alpha closed 06/2026: MoE forecasting + multi-LLM agent layer, built solo', '06/26'],
 ].forEach(([h, tag], i) => {
   const y = Nn.y + 36 + i * 15;
-  out.push(t(Nn.x + 8, y, `${21 + i})`, { fill: C.cyan, size: 12 }));
+  out.push(t(Nn.x + 8, y, `${21 + i})`, { fill: C.label, size: 12 }));
   out.push(t(Nn.x + 40, y, h, { fill: C.white, size: 12.5 }));
   out.push(t(Nn.x + Nn.w - 8, y, tag, { fill: C.grey, size: 12, anchor: 'end' }));
 });
@@ -184,7 +187,7 @@ const items = tape.map(([sym, st, up]) => {
 const tapeW = Math.round(tx);
 const tapeSVG = off => items.map(it => {
   const x = it.x + off;
-  let s = t(x, 0, it.sym, { fill: C.cyan, size: 12.5 });
+  let s = t(x, 0, it.sym, { fill: C.orange, size: 12.5 });
   let sx = x + it.sym.length * CH + 8;
   if (it.up === 'down') { s += t(sx, -0.5, '▼', { fill: C.red, size: 10 }); sx += 14; }
   else if (it.up) { s += t(sx, -0.5, '▲', { fill: C.cyan, size: 10 }); sx += 14; }
