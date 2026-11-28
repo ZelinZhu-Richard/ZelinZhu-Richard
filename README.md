@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zelinzhu-richard.github.io/">
-    <img src="./assets/terminal.svg" width="100%" alt="Richard (Zelin) Zhu: high school senior into ML and quant. Building ZeroMind; ML research at UNC PRIMES; quant dev at MeridianAlgo. Shipped Nexus Tensor Alpha, EqualVoice, The Starsea Line and Paper Piano.">
+    <img src="./assets/quant-desk.svg" width="100%" alt="Richard (Zelin) Zhu: high school senior into ML and quant, shown as a market terminal. Building ZeroMind; ML research at UNC PRIMES; quant dev at MeridianAlgo. Shipped Nexus Tensor Alpha and EqualVoice.">
   </a>
 </p>
 
@@ -66,4 +66,12 @@ High school senior interested in ML + quant. I'm not just enthusiastic about AI,
   <img height="195" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ZelinZhu-Richard&theme=shadow_blue&layout=compact" alt="Top languages">
 </p>
 
-<sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. The terminal above is drawn by [`tools/build-terminal.mjs`](tools/build-terminal.mjs).</sub>
+### `~/sky`
+
+<p align="center">
+  <a href="https://zelinzhu-richard.github.io/">
+    <img src="./assets/constellation.svg" width="100%" alt="A star chart titled Richard Zhu, the constellation of things shipped: ZeroMind is the brightest star, joined to Nexus Tensor Alpha, EqualVoice, Apex Analysis, Paper Piano, Domain Expansion, Gym, Daily, The Starsea Line, POV Films and Neon Rain.">
+  </a>
+</p>
+
+<sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. Both images are drawn by code in [`tools/`](tools/): run `node build.mjs` in `tools/quant-desk` or `tools/constellation`.</sub>
