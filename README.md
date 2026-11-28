@@ -38,6 +38,10 @@ High school senior interested in ML + quant. I'm not just enthusiastic about AI,
 - [POV Films](https://github.com/ZelinZhu-Richard/ZelinZhu-Richard.github.io/tree/main/workspace/pov-films): five first-person night films built in Blender, plus a real-time three.js viewer.
 - [Neon Rain](https://zelinzhu-richard.github.io/video/): agentic AI filmmaking with image models, computer graphics and temporal checks.
 
+<p align="center">
+  <img src="./assets/travel-poster.svg" width="100%" alt="A 1930s Art Deco travel poster: By night train to Richard Zhu. A steam train crosses a viaduct under aurora rays and snowy peaks while a lone skier watches. ML + quant, one shipped thing at a time. Now building ZeroMind.">
+</p>
+
 ### `~/stack`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -74,4 +78,4 @@ High school senior interested in ML + quant. I'm not just enthusiastic about AI,
   </a>
 </p>
 
-<sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. Both images are drawn by code in [`tools/`](tools/): run `node build.mjs` in `tools/quant-desk` or `tools/constellation`.</sub>
+<sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. All three images are drawn by code in [`tools/`](tools/): run `node build.mjs` in `tools/quant-desk`, `tools/travel-poster` or `tools/constellation`.</sub>
