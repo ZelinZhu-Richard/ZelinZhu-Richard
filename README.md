@@ -59,11 +59,4 @@ High school senior interested in ML + quant. I'm not just enthusiastic about AI,
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-### `~/stats`
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ZelinZhu-Richard&theme=shadow_blue" alt="GitHub streak">
-  <img height="195" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ZelinZhu-Richard&theme=shadow_blue&layout=compact" alt="Top languages">
-</p>
-
 <sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. The rotating header is drawn by code in [`tools/`](tools/): each design has its own `build.mjs`, and `tools/rotation/build.mjs` combines them.</sub>
