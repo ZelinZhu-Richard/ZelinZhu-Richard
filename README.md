@@ -27,12 +27,13 @@
 trader:     Richard (Zelin) Zhu
 desk:       ml + quant
 stage:      high school senior
-universe:   [statistics, machine-learning, quant, ai-evaluation, logic, judgement]
-execution:  one shipped thing at a time       # build in public
-horizon:    [algorithm developer, trader, hedge fund manager]
+universe:   [statistics, machine-learning, quant,
+             ai-evaluation, logic, judgement]
+execution:  one shipped thing at a time   # build in public
+horizon:    [algo developer, trader, hedge fund manager]
 overnight:  "03:00 · snow · northern lights"
 off_desk:   skiing
-locales:    [en, zh, wuu]                      # English, Mandarin, Shanghainese
+locales:    [en, zh, wuu]   # English, Mandarin, Shanghainese
 ```
 
 ### `POSITIONS`
