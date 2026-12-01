@@ -10,53 +10,83 @@
   <a href="https://x.com/zzl_richard">X</a>
 </p>
 
-### `~/whoami`
+### `SESSION`
 
-High school senior interested in ML + quant. I'm not just enthusiastic about AI, I'm obsessed with it, and I build in public, one shipped thing at a time. Where I'm going: algorithm developer, trader, hedge fund manager. Off the keyboard: skiing, or standing in the snow at 3am watching the northern lights.
+```text
+8=FIX.4.4|35=A|49=ZelinZhu-Richard|56=GITHUB|52=20261130-03:00:00.000|98=0|108=30|58=high school senior, ML + quant, building in public|10=000|
+```
 
-### `~/now`
+<sub>Logon accepted. `49` sender, `52` sending time (aurora hour), `58` free text.</sub>
 
-- **ZeroMind**: one agent that runs on every frontier model, keeps a single memory of your whole life, and gets better at it every week.
-- **ML research at UNC PRIMES**: machine learning on images.
-- **Quant developer at MeridianAlgo**: building the open-source [Apex Analysis](https://apexanalysis.streamlit.app/) platform ([repo](https://github.com/ZelinZhu-Richard/Apex-Analysis)).
+### `MANDATE`
 
-### `~/shipped`
+```yaml
+# strategy.yaml
+trader:     Richard (Zelin) Zhu
+desk:       ml + quant
+stage:      high school senior
+universe:   [statistics, machine-learning, quant, ai-evaluation, logic, judgement]
+execution:  one shipped thing at a time       # build in public
+horizon:    [algorithm developer, trader, hedge fund manager]
+overnight:  "03:00 · snow · northern lights"
+off_desk:   skiing
+locales:    [en, zh, wuu]                      # English, Mandarin, Shanghainese
+```
 
-- [**Nexus Tensor Alpha (Al9ha)**](https://github.com/ZelinZhu-Richard/Nexus-Tensor-Alpha): AI-native quant research I designed and built solo, 2025 to June 2026. A Mixture-of-Experts forecasting stack with a multi-LLM agent layer. · [live](https://al9ha.vercel.app/)
-- [**EqualVoice**](https://github.com/ZelinZhu-Richard/SCAI-duke-2026): a benchmark for accent bias in speech-to-text. I captained the only all-high-school team in the Duke SCAI Hackathon finals. · [Devpost](https://devpost.com/software/equalvoice-jf1y79)
+### `POSITIONS`
 
-### `~/experiments`
+| SYM | Instrument | Side | TIF | OrdStatus | Thesis |
+|:--|:--|:--|:--|:--|:--|
+| `ZMND` | **ZeroMind** | `LONG` | `GTC` | **`PARTIALLY_FILLED`** | One agent that runs on every frontier model, keeps a single memory of your whole life, and gets better at it every week. Filled so far: a repo and a demo slide. |
+| `PRMS` | **UNC PRIMES** | `LONG` | `GTC` | `WORKING` | Machine learning research on images. |
+| `APEX` | **MeridianAlgo · Apex Analysis** | `LONG` | `GTC` | `WORKING` | Quant developer since Sep 2025 on [Apex Analysis](https://apexanalysis.streamlit.app/), an open-source ML stock analysis platform, with a five-person engineering team. [repo](https://github.com/ZelinZhu-Richard/Apex-Analysis) |
 
-- [Paper Piano](https://zelinzhu-richard.github.io/ppiano/): play chords with hand gestures, or play a keyboard drawn on paper.
-- [Domain Expansion](https://zelinzhu-richard.github.io/domainexp/): frame a window with your fingers and the world inside it turns to pixels.
-- [Gym](https://zelinzhu-richard.github.io/gym/): count push-ups and fly a bird with your body. The camera stays on your device.
-- [Daily](https://zelinzhu-richard.github.io/daily/): my habit game in public. Finished tasks feed pets that level up.
+### `BLOTTER`
 
-### `~/films`
+```diff
+  DATE      SIDE   SYM    EVENT
++ 2025      BUY    NTA    open Nexus Tensor Alpha: solo AI-native quant research
++ 2025-09   BUY    APEX   join MeridianAlgo as quant developer
++ 2026      BUY    EQVC   EqualVoice: accent-bias benchmark for speech-to-text
++ 2026      FILL   EQVC   Duke SCAI Hackathon finalist, the only all-high-school team (captain)
+- 2026-06   CLOSE  NTA    close Nexus Tensor Alpha: MoE forecasting + multi-LLM agent layer
++ NOW       BUY    ZMND   ZeroMind: one agent, every frontier model, one memory
+```
 
-- [The Starsea Line](https://github.com/ZelinZhu-Richard/ZelinZhu-Richard.github.io/tree/main/workspace/starsea): a 72-second anime short rendered entirely from code, with a synthesized soundtrack.
-- [POV Films](https://github.com/ZelinZhu-Richard/ZelinZhu-Richard.github.io/tree/main/workspace/pov-films): five first-person night films built in Blender, plus a real-time three.js viewer.
-- [Neon Rain](https://zelinzhu-richard.github.io/video/): agentic AI filmmaking with image models, computer graphics and temporal checks.
+<sub>Tickets: [`NTA`](https://github.com/ZelinZhu-Richard/Nexus-Tensor-Alpha) ([live](https://al9ha.vercel.app/)) · [`EQVC`](https://github.com/ZelinZhu-Richard/SCAI-duke-2026) ([Devpost](https://devpost.com/software/equalvoice-jf1y79)) · [`APEX`](https://github.com/ZelinZhu-Richard/Apex-Analysis)</sub>
 
-### `~/stack`
+### `SIDE BOOK`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_%26_MCP-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+| SYM | Strategy | Type | Venue |
+|:--|:--|:--|:--|
+| `PPNO` | [Paper Piano](https://zelinzhu-richard.github.io/ppiano/) | chords from hand gestures, or a keyboard drawn on paper | browser, on-device |
+| `DMEX` | [Domain Expansion](https://zelinzhu-richard.github.io/domainexp/) | frame a window with your fingers; it turns to pixels | browser, on-device |
+| `GYM` | [Gym](https://zelinzhu-richard.github.io/gym/) | push-up counter; fly a bird with your body | browser, on-device |
+| `DAILY` | [Daily](https://zelinzhu-richard.github.io/daily/) | habit game: finished tasks feed pets | browser |
+| `STARSEA` | [The Starsea Line](https://github.com/ZelinZhu-Richard/ZelinZhu-Richard.github.io/tree/main/workspace/starsea) | 72-second anime short, rendered entirely from code | film |
+| `POV` | [POV Films](https://github.com/ZelinZhu-Richard/ZelinZhu-Richard.github.io/tree/main/workspace/pov-films) | five first-person night films, Blender + three.js | film |
+| `NRAIN` | [Neon Rain](https://zelinzhu-richard.github.io/video/) | agentic AI filmmaking | film |
+
+### `EXECUTION STACK`
+
+```ini
+; stack.lock
+[lang]    python  c++  typescript  javascript
+[ml]      pytorch  tensorflow  scikit-learn  numpy  pandas
+[web]     react  next.js  fastapi  three.js
+[render]  blender
+[ops]     docker  git  figma
+```
+
+### `RISK`
+
+```text
+max_concurrent_ships   1
+open_positions         3      ZMND  PRMS  APEX
+closed_positions       2      NTA   EQVC
+leverage               none   (high school senior)
+```
+
+<sub>Positions are projects, not securities. Not investment advice.</sub>
 
 <sub>More on [my site](https://zelinzhu-richard.github.io/), including my [curated GitHub stars](https://zelinzhu-richard.github.io/github/stars/) and [research stack](https://zelinzhu-richard.github.io/github/stars/research/). I speak English, Mandarin and Shanghainese. The rotating header is drawn by code in [`tools/`](tools/): each design has its own `build.mjs`, and `tools/rotation/build.mjs` combines them.</sub>
