@@ -13,7 +13,9 @@
 ### `SESSION`
 
 ```text
-8=FIX.4.4|35=A|49=ZelinZhu-Richard|56=GITHUB|52=20261130-03:00:00.000|98=0|108=30|58=high school senior, ML + quant, building in public|10=000|
+8=FIX.4.4 | 35=A | 49=ZelinZhu-Richard | 56=GITHUB
+52=20261130-03:00:00.000 | 98=0 | 108=30
+58=high school senior, ML + quant, building in public | 10=000
 ```
 
 <sub>Logon accepted. `49` sender, `52` sending time (aurora hour), `58` free text.</sub>
@@ -35,22 +37,22 @@ locales:    [en, zh, wuu]                      # English, Mandarin, Shanghainese
 
 ### `POSITIONS`
 
-| SYM | Instrument | Side | TIF | OrdStatus | Thesis |
-|:--|:--|:--|:--|:--|:--|
-| `ZMND` | **ZeroMind** | `LONG` | `GTC` | **`PARTIALLY_FILLED`** | One agent that runs on every frontier model, keeps a single memory of your whole life, and gets better at it every week. Filled so far: a repo and a demo slide. |
-| `PRMS` | **UNC PRIMES** | `LONG` | `GTC` | `WORKING` | Machine learning research on images. |
-| `APEX` | **MeridianAlgo · Apex Analysis** | `LONG` | `GTC` | `WORKING` | Quant developer since Sep 2025 on [Apex Analysis](https://apexanalysis.streamlit.app/), an open-source ML stock analysis platform, with a five-person engineering team. [repo](https://github.com/ZelinZhu-Richard/Apex-Analysis) |
+| SYM | Instrument | Side · TIF | OrdStatus | Thesis |
+|:--|:--|:--|:--|:--|
+| `ZMND` | **ZeroMind** | `LONG` `GTC` | **`PARTIAL_FILL`** | One agent that runs on every frontier model, keeps a single memory of your whole life, and gets better at it every week. Filled so far: a repo and a demo slide. |
+| `PRMS` | **UNC PRIMES** | `LONG` `GTC` | `WORKING` | Machine learning research on images. |
+| `APEX` | **MeridianAlgo** | `LONG` `GTC` | `WORKING` | Quant developer since Sep 2025 on [Apex Analysis](https://apexanalysis.streamlit.app/), an open-source ML stock analysis platform. [repo](https://github.com/ZelinZhu-Richard/Apex-Analysis) |
 
 ### `BLOTTER`
 
 ```diff
-  DATE      SIDE   SYM    EVENT
-+ 2025      BUY    NTA    open Nexus Tensor Alpha: solo AI-native quant research
-+ 2025-09   BUY    APEX   join MeridianAlgo as quant developer
-+ 2026      BUY    EQVC   EqualVoice: accent-bias benchmark for speech-to-text
-+ 2026      FILL   EQVC   Duke SCAI Hackathon finalist, the only all-high-school team (captain)
-- 2026-06   CLOSE  NTA    close Nexus Tensor Alpha: MoE forecasting + multi-LLM agent layer
-+ NOW       BUY    ZMND   ZeroMind: one agent, every frontier model, one memory
+  DATE     SIDE   SYM    EVENT
++ 2025     BUY    NTA    Nexus Tensor Alpha: solo AI-native quant
++ 2025-09  BUY    APEX   join MeridianAlgo, quant developer
++ 2026     BUY    EQVC   EqualVoice: accent bias in speech-to-text
++ 2026     FILL   EQVC   Duke SCAI finalist, captain, all-HS team
+- 2026-06  CLOSE  NTA    MoE forecasting + multi-LLM agents, closed
++ NOW      BUY    ZMND   ZeroMind: every model, one memory
 ```
 
 <sub>Tickets: [`NTA`](https://github.com/ZelinZhu-Richard/Nexus-Tensor-Alpha) ([live](https://al9ha.vercel.app/)) · [`EQVC`](https://github.com/ZelinZhu-Richard/SCAI-duke-2026) ([Devpost](https://devpost.com/software/equalvoice-jf1y79)) · [`APEX`](https://github.com/ZelinZhu-Richard/Apex-Analysis)</sub>
